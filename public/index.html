@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Cart</title>
+
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+   <!-- font link -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <!-- custom css file link -->
+   <link rel="stylesheet" href="./style.css">
+  </head>
+<body>
+ <!-- head section start -->
+ <header class="header">
+   <a herf="#" class="logo"><i class="fas fa-shopping-basket"></i>Fresh Cart</a>
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#features">features</a>
+        <a href="#products">products</a>
+        <a href="#categories">categories</a>
+        <a href="#review">review</a>
+        <a href="#blogs">blogs</a>
+    </nav>
+
+    <div class="icons">
+        <div class="fas fa-bars" id="menu-btn"></div>
+        <div class="fas fa-search" id="search-btn"></div>
+        <div class="fas fa-shopping-cart" id="cart-btn"></div>
+        <div class="fas fa-user" id="login-btn"></div>
+
+    </div>
+
+    <from  action="" class="search-form">
+     <input type="search" id="search-box" placeholder="Search here...">
+     <label for="search-box" class="fas fa-search"></label>
+    </from>
+
+    <div class="shopping-cart">
+      <div class="total">Total: ₹<span id="total-price">0</span>/-</div>
+      <div id="cart-items"></div>
+      <a href="#" class="btn" id="checkout-btn">Check Out</a>
+  </div>
+
+  <form action="/login" method="POST" class="login-form">
+    <h3>Login Now</h3>
+    <input type="email" name="email" placeholder="Enter the email" class="box" required>
+    <input type="password" name="password" placeholder="Enter the password" class="box" required>
+    <p>Forget password? <a href="#">Click here</a></p>
+    <p>Don't have an account? <a href="#">Create now</a></p>
+    <input type="submit" value="Login" class="btn">
+ </form>
+
+</header>
+<!-- head ses eikhen -->
+ <!-- home suru holo -->
+ <section class="home" id="home">
+   <div class="content">
+     <h3>fresh <span>organic</span> products for you</h3>
+     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae aspernatur aliquid 
+     doloremque esse vel nemo!</p>
+     <a href="#" class="btn">shop now</a>
+   </div>
+ </section>
+<!-- home ses holo -->
+
+<!-- features section  suru -->
+ <secction class="features" id="features">
+  <h1 class="heading">our <span>features</span></h1>
+  <div class="box-container">
+
+    <div class="box">
+      <img src="https://img.freepik.com/free-photo/basket-full-vegetables_1112-316.jpg?t=st=1744464475~exp=1744468075~hmac=2f521842d0d17c033d4aa8056c4c08589af613b97561a80608e9b3e02d5b4bbf&w=900" alt="organic food">
+      <h3>fresh and organic</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, eaque.</p>
+      <a href="#" class="btn">read more </a>
+    </div>
+
+    <div class="box">
+      <img src="https://img.freepik.com/free-vector/fast-free-delivery-logo-with-bike-man-courier_1308-46312.jpg?t=st=1744464678~exp=1744468278~hmac=ff27af89883e7d0772266d84d2976e196cdee65ab7a7ca36d41c02257a781c1e&w=826" alt="free delivery">
+      <h3>free delivery</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, eaque.</p>
+      <a href="#" class="btn">read more </a>
+    </div>
+
+    <div class="box">
+      <img src="https://img.freepik.com/free-vector/nfc-technology-concept-illustration_114360-14387.jpg?t=st=1744464814~exp=1744468414~hmac=53785ff86a7309e43777f9d8def5c9bf72e549b0b66414409615b72916c2f22b&w=900" alt="">
+      <h3>easy to payment</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, eaque.</p>
+      <a href="#" class="btn">read more </a>
+    </div>
+
+
+
+  </div>
+ </secction>
+
+
+<!-- features section  ses -->
+
+<!-- products suru -->
+ <section class="products" id="products">
+ <h1 class="heading">our <span>products</span></h1>
+
+  <div class="swiper product-slider"> 
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide box"
+     data-name="fresh orange"
+     data-price="70"
+     data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+     
+  <img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+  <h3>fresh orange</h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+   </div>
+   <a href="#" class="btn add-to-cart">add to cart</a>
+   </div>
+
+   <div class="swiper-slide box"
+     data-name="Fresh Banana"
+     data-price="20"
+     data-img="https://img.freepik.com/free-vector/vector-ripe-yellow-banana-bunch-isolated-white-background_1284-45456.jpg?t=st=1745256867~exp=1745260467~hmac=bd6c9c81dcb57fa7afa9786a79107abf4bb8aacf671bccf6aa8ad7b27fd93e69&w=1380">
+     
+  <img src="https://img.freepik.com/free-vector/vector-ripe-yellow-banana-bunch-isolated-white-background_1284-45456.jpg?t=st=1745256867~exp=1745260467~hmac=bd6c9c81dcb57fa7afa9786a79107abf4bb8aacf671bccf6aa8ad7b27fd93e69&w=1380" alt="Fresh Banana">
+  <h3>fresh Banana</h3>
+  <div class="price">₹20/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+ 
+
+     <div class="swiper-slide box"
+     data-name="Red Grapes"
+     data-price="80"
+     data-img="https://img.freepik.com/free-photo/fresh-red-grapes-with-leaves-isolated-white_167946-37.jpg?t=st=1746728919~exp=1746732519~hmac=25979ba39bc6db63782e747f9a045fe3c92486bca35fd58084fdf0a51054c56b&w=740"> 
+  <img src="https://img.freepik.com/free-photo/fresh-red-grapes-with-leaves-isolated-white_167946-37.jpg?t=st=1746728919~exp=1746732519~hmac=25979ba39bc6db63782e747f9a045fe3c92486bca35fd58084fdf0a51054c56b&w=740" alt="red grapes">
+  <h3>Red Grapes</h3>
+  <div class="price">₹80/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+     data-name="Green Grapes"
+     data-price="60"
+     data-img="https://img.freepik.com/free-photo/delicious-bunch-grapes_1203-1891.jpg?t=st=1746729128~exp=1746732728~hmac=0192d88ea137b74c95db6efaf3d5532f433f09469e4369d2539b79549e169b16&w=740">
+     
+  <img src="https://img.freepik.com/free-photo/delicious-bunch-grapes_1203-1891.jpg?t=st=1746729128~exp=1746732728~hmac=0192d88ea137b74c95db6efaf3d5532f433f09469e4369d2539b79549e169b16&w=740" alt="fresh orange">
+  <h3>Green Grapes/h3>
+  <div class="price">₹60/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+     data-name="Fresh Apple"
+     data-price="100"
+     data-img="https://img.freepik.com/premium-photo/green-apple-isolated_253984-5795.jpg?w=900">
+     
+  <img src="https://img.freepik.com/premium-photo/green-apple-isolated_253984-5795.jpg?w=900" alt="fresh orange">
+  <h3>Fresh Apple</h3>
+  <div class="price">₹100/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+</div></div>
+<div class="swiper product-slider"> 
+  <div class="swiper-wrapper">
+    
+    <div class="swiper-slide box"
+   data-name="Potato"
+   data-price="100"
+   data-img="https://img.freepik.com/premium-photo/potato_55883-3638.jpg?w=900">
+   
+<img src="https://img.freepik.com/premium-photo/potato_55883-3638.jpg?w=900" alt="Potato">
+<h3>Potato</h3>
+<div class="price">₹100/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+ </div>
+ <a href="#" class="btn add-to-cart">add to cart</a>
+ </div>
+ <div class="swiper-slide box"
+   data-name="Tomato"
+   data-price="20"
+   data-img="https://img.freepik.com/free-photo/fresh-red-tomatoes_2829-13449.jpg?t=st=1746729828~exp=1746733428~hmac=ddc3d252c804a08662a240cc5eaef2fe977fa48ebf036271ee3afb6cff8638f5&w=900">
+   
+<img src="https://img.freepik.com/free-photo/fresh-red-tomatoes_2829-13449.jpg?t=st=1746729828~exp=1746733428~hmac=ddc3d252c804a08662a240cc5eaef2fe977fa48ebf036271ee3afb6cff8638f5&w=900" alt="Tomato">
+<h3>Tomato</h3>
+<div class="price">₹20/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="Cabbage"
+   data-price="20"
+   data-img="https://img.freepik.com/premium-photo/whole-green-cabbage-half-isolated-white-with-clipping-path_34168-957.jpg?w=900">
+   
+<img src="https://img.freepik.com/premium-photo/whole-green-cabbage-half-isolated-white-with-clipping-path_34168-957.jpg?w=900" alt="Cabbage">
+<h3>fCabbage</h3>
+<div class="price">₹20/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="fresh orange"
+   data-price="70"
+   data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+   
+<img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+<h3>fresh orange</h3>
+<div class="price">₹70/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="fresh orange"
+   data-price="70"
+   data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+   
+<img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+<h3>fresh orange</h3>
+<div class="price">₹70/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+</div></div>
+<div class="swiper product-slider"> 
+  <div class="swiper-wrapper">
+    
+    <div class="swiper-slide box"
+   data-name="Butter"
+   data-price="50"
+   data-img="https://img.freepik.com/free-photo/high-angle-shot-piece-butter-isolated-white-background_181624-25433.jpg?t=st=1746730230~exp=1746733830~hmac=26565906c2ec32250afa5d45209ccd5dfde165019198b87ea504fd5bfe651e69&w=900">
+   
+<img src="https://img.freepik.com/free-photo/high-angle-shot-piece-butter-isolated-white-background_181624-25433.jpg?t=st=1746730230~exp=1746733830~hmac=26565906c2ec32250afa5d45209ccd5dfde165019198b87ea504fd5bfe651e69&w=900" alt="Butter">
+<h3>Butter</h3>
+<div class="price">₹50/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+ </div>
+ <a href="#" class="btn add-to-cart">add to cart</a>
+ </div>
+ <div class="swiper-slide box"
+   data-name="Ghee"
+   data-price="150"
+   data-img="https://img.freepik.com/premium-photo/flowing-yellow-ghee-earthen-pot_1327546-13996.jpg?w=900">
+<img src="https://img.freepik.com/premium-photo/flowing-yellow-ghee-earthen-pot_1327546-13996.jpg?w=900" alt="Ghee">
+<h3>Ghee</h3>
+<div class="price">₹100/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="fresh orange"
+   data-price="70"
+   data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+   
+<img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+<h3>fresh orange</h3>
+<div class="price">₹70/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="fresh orange"
+   data-price="70"
+   data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+   
+<img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+<h3>fresh orange</h3>
+<div class="price">₹70/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+   data-name="fresh orange"
+   data-price="70"
+   data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+   
+<img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+<h3>fresh orange</h3>
+<div class="price">₹70/-</div>
+<div class="stars">
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star"></i>
+  <i class="fas fa-star-half-alt"></i>
+</div>
+<a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+</div></div>
+<div class="swiper product-slider"> 
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide box"
+     data-name="Turmeric Powder"
+     data-price="25"
+     data-img="https://img.freepik.com/free-photo/turmeric-powder_1323-401.jpg?t=st=1746730760~exp=1746734360~hmac=e5cc4ea018917a870acf26f8d314d8fce2b4cccae10a6681f0b2ab1fbc944e1b&w=900">
+     
+  <img src="https://img.freepik.com/free-photo/turmeric-powder_1323-401.jpg?t=st=1746730760~exp=1746734360~hmac=e5cc4ea018917a870acf26f8d314d8fce2b4cccae10a6681f0b2ab1fbc944e1b&w=900" alt="Turmeric Powder ">
+  <h3>Turmeric Powder </h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+   </div>
+   <a href="#" class="btn add-to-cart">add to cart</a>
+   </div>
+   <div class="swiper-slide box"
+     data-name="fresh orange"
+     data-price="70"
+     data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+     
+  <img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+  <h3>fresh orange</h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+ 
+<div class="swiper-slide box"
+     data-name="fresh orange"
+     data-price="70"
+     data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+     
+  <img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+  <h3>fresh orange</h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+     data-name="fresh orange"
+     data-price="70"
+     data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+     
+  <img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+  <h3>fresh orange</h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+
+<div class="swiper-slide box"
+     data-name="fresh orange"
+     data-price="70"
+     data-img="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900">
+     
+  <img src="https://img.freepik.com/free-photo/raw-cross-ingredient-studio-citrus_1172-204.jpg?w=900" alt="fresh orange">
+  <h3>fresh orange</h3>
+  <div class="price">₹70/-</div>
+  <div class="stars">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <a href="#" class="btn add-to-cart">add to cart</a>
+</div>
+</div></div>
+  
+
+      
+
+ </section>
+ 
+<!-- products section ses -->
+ <!-- categories suru -->
+ <section class="categories" id="categories">
+<h1 class="heading">product<span>categories</span></h1>
+ <div class="box-container">
+
+  <div class="box">
+    <img src="https://img.freepik.com/premium-photo/tasty-fruits-isolated-white_392895-27389.jpg?w=1380" alt="Fresh fruit">
+    <h3>fresh fruit</h3>
+    <p>Upto 35% off</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+
+  <div class="box">
+    <img src="https://img.freepik.com/free-photo/flat-lay-fresh-vegetables-fruits_23-2149271022.jpg?t=st=1745259348~exp=1745262948~hmac=beef153b38ce042008ceb8c5358f0e2379697d0ecf87fe441ff14968f2a729fd&w=1380" alt="fresh-vegitable">
+    <h3>Vegitables</h3>
+    <p>Upto 45% off</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+
+  <div class="box">
+    <img src="https://img.freepik.com/premium-photo/different-dairy-products-isolated_392895-15111.jpg?w=1380" alt="dairy-products">
+    <h3>Dairy products</h3>
+    <p>Upto 40% off</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+  <div class="box">
+    <img src="https://img.freepik.com/premium-photo/foodstuffs-donation-box-isolated-white-background-with-clipping-path-volunteer-help_622428-9824.jpg?w=1380" alt="Grocery Items ">
+    <h3>Grocery Items </h3>
+    <p>Upto 40% off</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+   
+
+ </div>
+
+ </section>
+ 
+
+
+ <!-- categories end -->
+
+ <!-- review suru -->
+  <section class="review" id="review">
+    <h1 class="heading">Customer's<span>Review</span></h1>
+    <div class=" swiper review-slider">
+      <div class="swiper-wrapper ">
+        <div class="swiper-slide box">
+
+          <img src="https://img.freepik.com/free-photo/bohemian-man-with-his-arms-crossed_1368-3542.jpg?t=st=1745426626~exp=1745430226~hmac=96ee0a4c64097093269c63d2d7e5125cb6ad309ff879fed41bd7abc70a123844&w=996" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias odio rerum mollitia impedit. Corporis ea atque similique! Laudantium, aspernatur.</p>
+          <h3>subrta</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="swiper-slide box">
+
+          <img src="https://img.freepik.com/free-photo/young-bearded-man-with-striped-shirt_273609-5677.jpg?t=st=1745426658~exp=1745430258~hmac=5dfa00fcdeb9093eae2afb9a5c38ca87ceb2e0e15c67f637dc9c93cca719b556&w=900" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias odio rerum mollitia impedit. Corporis ea atque similique! Laudantium, aspernatur.</p>
+          <h3>Ayan Bera</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="swiper-slide box">
+
+          <img src="https://img.freepik.com/free-photo/waist-up-portrait-handsome-serious-unshaven-male-keeps-hands-together-dressed-dark-blue-shirt-has-talk-with-interlocutor-stands-against-white-wall-self-confident-man-freelancer_273609-16320.jpg?t=st=1745426417~exp=1745430017~hmac=5ca94de528864ef3cb72399e80fa72ed5411c54f2039882d1f85a48eed5cc493&w=900" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias odio rerum mollitia impedit. Corporis ea atque similique! Laudantium, aspernatur.</p>
+          <h3>subrta dey</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="swiper-slide box">
+
+          <img src="https://img.freepik.com/free-photo/indoor-picture-cheerful-handsome-young-man-having-folded-hands-looking-directly-smiling-sincerely-wearing-casual-clothes_176532-10257.jpg?t=st=1745426700~exp=1745430300~hmac=a429d8934c590022d9084181b5f27e26bf6f84f1cd83e6f70c1ac9f5148980b8&w=900" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias odio rerum mollitia impedit. Corporis ea atque similique! Laudantium, aspernatur.</p>
+          <h3>subrta dey</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        
+      </div>
+
+    </div>
+  </section>
+ <!-- review ses -->
+
+ <!-- blogs suru  -->
+  <section class="blogs" id="blogs">
+    <h1 class="heading">our <span>Blogs</span></h1>
+    <div class="box-container">
+
+      <div class="box">
+        <img src="https://img.freepik.com/free-photo/healthy-vegetables-old-dark-background_1150-38009.jpg?t=st=1745441098~exp=1745444698~hmac=62ceb7d8e7fc082010ca5794818220dac4778f2e5a6df7e19f3f343febf6e540&w=740" alt="">
+        <div class="content">
+          <div class="icons">
+            <a href="#"><i class="fas fa-user"></i> by user</a>
+            <a href="#"><i class="fas fa-calendar"></i> 28th april 2025</a>
+          </div>
+          <h3>fresh and organic Vegitables and fruits</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+      <div class="box">
+        <img src="https://img.freepik.com/free-photo/view-allergens-commonly-found-dairy_23-2150170330.jpg?t=st=1745441051~exp=1745444651~hmac=29d8e5bb10c1c2d4c10cf7c67c10f5c5952c15afcab10bf86707201ac0d4cad2&w=740" alt="">
+        <div class="content">
+          <div class="icons">
+            <a href="#"><i class="fas fa-user"></i> by user</a>
+            <a href="#"><i class="fas fa-calendar"></i> 28th april 2025</a>
+          </div>
+          <h3>fresh Dairy products</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+      <div class="box">
+        <img src="https://img.freepik.com/free-photo/healthy-vegetables-old-dark-background_1150-38009.jpg?t=st=1745441098~exp=1745444698~hmac=62ceb7d8e7fc082010ca5794818220dac4778f2e5a6df7e19f3f343febf6e540&w=740" alt="">
+        <div class="content">
+          <div class="icons">
+            <a href="#"><i class="fas fa-user"></i> by user</a>
+            <a href="#"><i class="fas fa-calendar"></i> 28th april 2025</a>
+          </div>
+          <h3>fresh and organic Vegitables and fruits</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+ <!-- blogs ses  -->
+<!-- footer suru -->
+ <section class="footer">
+  <div class="box-container">
+    <div class="box">
+      <h3> organic Store <i class="fas fa-shopping-basket"></i></h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat praesentium adipisci voluptas ipsum! Vel, inventore.</p>
+    <div class="share">
+      <a href="#" class="fab fa-facebook-f"></a>
+      <a href="#" class="fab fa-twitter"></a>
+      <a href="#" class="fab fa-instagram"></a>
+      <a href="#" class="fab fa-whatsapp"></a>
+    </div>
+    </div>
+    <div class="box">
+      <h3>Contact Info</h3>
+      <a href="" class="links"><i class="fas fa-phone"></i>+91 1234567890</a>
+      <a href="" class="links"><i class="fas fa-phone"></i>+91 0987654321</a>
+      <a href="" class="links"><i class="fas fa-envelope"></i>subrata611@gmail.com</a>
+      <a href="" class="links"><i class="fas fa-map-marker-alt"></i> gharbeta-paschim medinipur-west bengal,721157</a>
+    </div>
+    <div class="box">
+      <h3>quick links</h3>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>home</a>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>features</a>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>products</a>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>categories</a>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>review</a>
+      <a href="" class="links"><i class="fas fa-arrow-right"></i>blogs</a>
+    </div>
+    <div class="box">
+      <h3>newsletter</h3>
+      <p>subscribe for latest updates</p>
+      <input type="email" placeholder="Enter your email" class="email">
+      <input type="submit" value="subscribe" class="btn">
+      <img src="https://cdn.cssauthor.com/wp-content/uploads/2023/02/Essential-Minimal-Payment-Icons.jpg?strip=all&lossy=1&ssl=1"  class="payment-img" alt="payment-img">
+    </div>
+  </div>
+ </section>
+
+ <!-- footer ses-->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  
+<!-- custom js -->
+ <script src="./script.js"></script>
+    
+</body>
+</html>
